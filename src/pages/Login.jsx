@@ -26,7 +26,7 @@ function Login() {
       })
     );
 
-    navigate("/");
+    navigate("/home");
   };
 
   return (
